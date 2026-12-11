@@ -15,7 +15,7 @@ $$a_p(E_n) = -\sum_{x \in \mathbb{F}_p} \chi(x^3 - n^2 x),$$
 which for $p \nmid 2n$ is the trace of Frobenius $p + 1 - \#E_n(\mathbb{F}_p)$. It is
 the same definition as in the record lax-712553. Three statements about it:
 
-1. **Deuring's vanishing.** For every integer $n$ and every prime $p \equiv 3 \pmod 4$,
+1. **Vanishing at $p \equiv 3 \pmod 4$.** For every integer $n$ and every prime $p \equiv 3 \pmod 4$,
    $a_p(E_n) = 0$. For $p \nmid 2n$ this says $\#E_n(\mathbb{F}_p) = p + 1$: the curve
    is supersingular at $p$. The reason is that $x^3 - n^2 x$ is odd and $-1$ is a
    non-square modulo such $p$.
@@ -40,7 +40,7 @@ character sum `−∑_x χ(x³ − n² x)`. -/
 noncomputable def a_p (n : ℤ) (p : ℕ) [Fact p.Prime] : ℤ :=
   -∑ x : ZMod p, quadraticChar (ZMod p) (x ^ 3 - (n : ZMod p) ^ 2 * x)
 
-/-- Deuring's vanishing: `a_p(E_n) = 0` for every `n` and every prime `p ≡ 3 (mod 4)`. -/
+/-- Vanishing at `p ≡ 3 (mod 4)`: `a_p(E_n) = 0` for every `n` and every prime `p ≡ 3 (mod 4)`. -/
 axiom a_p_eq_zero_of_mod_four_eq_three (n : ℤ) (p : ℕ) [Fact p.Prime] (hp : p % 4 = 3) :
     a_p n p = 0
 
