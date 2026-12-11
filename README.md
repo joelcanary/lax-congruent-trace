@@ -14,19 +14,13 @@ All three are classical. The contribution is their formal statement and kernel-c
 
 | Concept | Type | Title | Proved / stated |
 |---|---|---|---|
-| `OddCharacterSum` | theorem | The quadratic character sum of an odd function vanishes when −1 is a non-square | 1 / 1 |
 | `CongruentCurveTrace` | theorem | What the trace of the congruent number curves is at each prime, without the rank | 3 / 3 |
+| `OddCharacterSum` | theorem | The quadratic character sum of an odd function vanishes when −1 is a non-square | 1 / 1 |
 
 Each concept file states its results as `axiom`s beside a natural-language description
 (that is the archive's format: statements are separated from proofs); the proof of each
-one lives in `proofs/` and is checked by the Lean kernel.
-
-## Related records
-
-- [`lax-712553`](https://laxarchive.org/lax-712553/): the quadratic twist formula
-  $a_p(E_n) = \chi(n)\,a_p(E_1)$ and the parity of Tunnell's counts, with the same
-  definition of $a_p$. The third statement here is its square, proved again in this
-  submission so that it stands on its own.
+one lives in `proofs/` and is checked by the Lean kernel. `build-output.json` is the
+archive's own build record for this source commit.
 
 ## How to cite
 
@@ -44,6 +38,47 @@ statements and proofs, and a registered record cannot change under the citation
 }
 ```
 
-## Licence
+Author: Joel Cruz Cabrera, ORCID [0009-0005-4048-1237](https://orcid.org/0009-0005-4048-1237).
 
-Apache License 2.0.
+## Rebuilding it
+
+```bash
+npm install -g lax-archive
+lax build          # Lean v4.33.0, Mathlib db584cd6d46c
+```
+
+The pins are in `manifest.yaml`; the archive's build of this commit
+(`42339ad`) is recorded in `build-output.json`
+(`archiveSha` `0e1126bd2598`).
+
+## Related
+
+- The six records and their live counts: https://kodamaseclabs.com/publications
+- The odd-function lemma (`OddCharacterSum`) is also in Mathlib since 29 October 2026: https://github.com/leanprover-community/mathlib4/pull/44122. The archive's pinned Mathlib predates it, so it is proved here.
+- The quadratic twist formula behind the third statement is the record lax-712553: https://laxarchive.org/lax-712553/
+
+## Use of AI
+
+An AI tool (an agent running on the author's machine) wrote the Lean under the
+author's direction; the author set the statements, reviewed every declaration
+and checked the build before submitting. The archive then rebuilt everything
+independently. What is proved is exactly what the kernel accepted, no more.
+
+## License
+
+Apache-2.0 (the archive's required license), see `LICENSE`.
+
+<details><summary>BibTeX entries the record itself cites</summary>
+
+```bibtex
+@book{koblitz1993,
+  author = {Koblitz, Neal},
+  title = {Introduction to Elliptic Curves and Modular Forms},
+  publisher = {Springer},
+  series = {Graduate Texts in Mathematics},
+  volume = {97},
+  edition = {2},
+  year = {1993}
+}
+```
+</details>
