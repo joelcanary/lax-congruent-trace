@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the Lax Lean Archive record, which is permanent: lax-516067."
+type: dataset
+title: "Congruent number curves: where the trace of Frobenius vanishes, and why its size does not depend on n"
+authors:
+  - family-names: Cruz Cabrera
+    given-names: Joel
+    orcid: https://orcid.org/0009-0005-4048-1237
+identifiers:
+  - type: url
+    value: https://laxarchive.org/lax-516067/
+    description: Lax Lean Archive record (registered 2026-12-11; statements and kernel-checked proofs)
+repository-code: https://github.com/joelcanary/lax-congruent-trace
+url: https://laxarchive.org/lax-516067/
+license: Apache-2.0
+date-released: 2026-12-11
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal proof
+  - congruent numbers
+  - elliptic curves
