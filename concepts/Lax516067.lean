@@ -1,0 +1,2 @@
+import Lax516067.OddCharacterSum
+import Lax516067.CongruentCurveTrace
